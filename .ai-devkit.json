@@ -1,0 +1,17 @@
+{
+  "version": "0.14.0",
+  "environments": [
+    "github"
+  ],
+  "initializedPhases": [
+    "requirements",
+    "design",
+    "planning",
+    "implementation",
+    "testing",
+    "deployment",
+    "monitoring"
+  ],
+  "createdAt": "2026-02-22T10:35:30.390Z",
+  "updatedAt": "2026-02-22T10:35:30.446Z"
+}
